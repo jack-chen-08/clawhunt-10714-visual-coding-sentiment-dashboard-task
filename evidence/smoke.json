@@ -1,0 +1,28 @@
+{
+ "port": 48863,
+ "kpi_first": "3,000",
+ "kpi_all": [
+  "3,000",
+  "-0.146",
+  "47.9%",
+  "4.01"
+ ],
+ "table_rows": 6,
+ "alerts_initial": 3,
+ "svg_count": 3,
+ "count_label_7d": "筛选后 779 条",
+ "alerts_after_slider": null,
+ "alerts_4": 1,
+ "badges_4": [
+  "负面",
+  "负面",
+  "常态",
+  "负面",
+  "常态",
+  "常态"
+ ],
+ "count_label_wb": "筛选后 216 条",
+ "js_errors": [],
+ "fails": [],
+ "result": "PASS"
+}
