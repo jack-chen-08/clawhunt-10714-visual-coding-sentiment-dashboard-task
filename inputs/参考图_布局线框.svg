@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620" font-family="sans-serif">
+  <rect width="960" height="620" fill="#fff"/>
+  <text x="24" y="34" font-size="17" fill="#222">舆情监测看板 · 布局线框（客户手绘稿转写，我方自绘，无第三方素材）</text>
+  <rect x="24" y="52" width="912" height="42" rx="6" fill="#eef1f4" stroke="#c8d0d8"/>
+  <text x="36" y="78" font-size="12" fill="#555">标题 + 时间窗切换(7/14/30) · 平台下拉 · 主题下拉 · 爆发阈值滑块 · 导出按钮</text>
+  <g fill="#f7f9fb" stroke="#c8d0d8">
+    <rect x="24" y="106" width="216" height="66" rx="6"/><rect x="256" y="106" width="216" height="66" rx="6"/>
+    <rect x="488" y="106" width="216" height="66" rx="6"/><rect x="720" y="106" width="216" height="66" rx="6"/>
+  </g>
+  <g font-size="12" fill="#555"><text x="36" y="132">KPI 样本条数</text><text x="268" y="132">KPI 情绪指数</text><text x="500" y="132">KPI 负面占比</text><text x="732" y="132">KPI 最高爆发指数</text></g>
+  <rect x="24" y="184" width="912" height="176" rx="6" fill="#f7f9fb" stroke="#c8d0d8"/>
+  <text x="36" y="208" font-size="12" fill="#555">时间线：每日条数 正/中/负 堆叠（含图例）</text>
+  <path d="M60,336 L60,300 L140,292 L220,304 L300,286 L380,296 L460,258 L540,236 L620,240 L700,304 L780,320 L860,330 L900,332 L900,344 L60,344 Z" fill="#b8c2cc" opacity=".7"/>
+  <rect x="24" y="372" width="440" height="150" rx="6" fill="#f7f9fb" stroke="#c8d0d8"/>
+  <text x="36" y="396" font-size="12" fill="#555">热词 Top10（横向条）</text>
+  <g fill="#9bb4d8"><rect x="56" y="408" width="300" height="9"/><rect x="56" y="424" width="260" height="9"/><rect x="56" y="440" width="230" height="9"/><rect x="56" y="456" width="200" height="9"/></g>
+  <rect x="480" y="372" width="456" height="150" rx="6" fill="#f7f9fb" stroke="#c8d0d8"/>
+  <text x="492" y="396" font-size="12" fill="#555">平台分布（横向条）</text>
+  <g fill="#9bb4d8"><rect x="512" y="408" width="330" height="9"/><rect x="512" y="424" width="325" height="9"/><rect x="512" y="440" width="318" height="9"/><rect x="512" y="456" width="300" height="9"/></g>
+  <rect x="24" y="534" width="912" height="72" rx="6" fill="#f7f9fb" stroke="#c8d0d8"/>
+  <text x="36" y="556" font-size="12" fill="#555">主题事件聚类表（6 行：主题/条数/情绪指数/最高爆发/峰值日/状态徽章）＋ 预警日列表</text>
+</svg>
