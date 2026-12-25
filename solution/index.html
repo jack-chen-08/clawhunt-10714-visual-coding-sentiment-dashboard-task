@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>舆情监测看板 · 参考成品</title>
+<style>
+  :root { --bg:#f5f7f9; --card:#fff; --ink:#1d2731; --muted:#6b7a89; --line:#e6eaee; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:14px/1.5 -apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; background:var(--bg); color:var(--ink); }
+  header { display:flex; flex-wrap:wrap; gap:12px; align-items:center; padding:16px 22px; background:#fff; border-bottom:1px solid var(--line); }
+  h1 { margin:0; font-size:18px; }
+  .controls { display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-left:auto; }
+  button, select, input[type=range] { font:inherit; }
+  button { padding:5px 10px; border:1px solid var(--line); background:#fff; border-radius:6px; cursor:pointer; }
+  button[aria-pressed=true] { background:#1d2731; color:#fff; border-color:#1d2731; }
+  main { padding:16px 22px 40px; display:flex; flex-direction:column; gap:14px; }
+  .kpis { display:grid; grid-template-columns:repeat(4,minmax(140px,1fr)); gap:12px; }
+  .kpi, .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px; }
+  .kpi .k { color:var(--muted); font-size:12px; }
+  .kpi .v { font-size:22px; font-weight:600; font-variant-numeric:tabular-nums; }
+  .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+  .card.wide { grid-column:1/-1; }
+  .card h3 { margin:0 0 8px; font-size:14px; color:#2b3a48; }
+  .chart { width:100%; height:auto; display:block; }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th, td { text-align:left; padding:6px 8px; border-bottom:1px solid var(--line); font-variant-numeric:tabular-nums; }
+  th { color:var(--muted); font-weight:500; }
+  .badge { display:inline-block; padding:1px 7px; border-radius:999px; font-size:12px; }
+  .badge.red { background:#fbe3e3; color:#a52b2b; }
+  .badge.amber { background:#fdf0d8; color:#8a5a12; }
+  .badge.grey { background:#eef1f4; color:#5b6875; }
+  .alerts { margin:0; padding-left:18px; }
+  .muted { color:var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <h1>舆情监测看板</h1>
+  <span id="rangeLabel" class="muted"></span>
+  <span id="countLabel" class="muted"></span>
+  <div class="controls">
+    <button data-days="7" aria-pressed="false">近 7 天</button>
+    <button data-days="14" aria-pressed="false">近 14 天</button>
+    <button data-days="30" aria-pressed="true">近 30 天</button>
+    <select id="platform" aria-label="平台筛选"></select>
+    <select id="topic" aria-label="主题筛选"></select>
+    <label>爆发阈值 <input id="burst" type="range" min="1" max="4" step="0.1" value="2"></label>
+    <button id="export">导出筛选 CSV</button>
+  </div>
+</header>
+<main id="app"><p class="muted">载入中…</p></main>
+<script type="module" src="./src/app.mjs"></script>
+<script>
+  // file:// 下 fetch 会被同源策略拦；此处给出可见提示，本地请用 run.sh 起 http 服务。
+  if (location.protocol === "file:") {
+    document.getElementById("app").innerHTML =
+      '<p class="muted">请用 <code>bash run.sh</code> 启动本地服务后再访问（file:// 无法 fetch CSV）。</p>';
+  }
+</script>
+</body>
+</html>
