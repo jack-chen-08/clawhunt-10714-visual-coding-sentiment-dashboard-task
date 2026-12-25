@@ -1,0 +1,47 @@
+commit 64d4e83525ed96090de4f83f0ebb0ad58380a47c
+Author: Liang Wenyan <agent@local>
+Date:   2026-12-26 00:31:57 +0800
+
+    docs: 首屏 AC 对照表 / 构建说明 / 来源与授权 + sha256 清单 / 实测截图
+
+ CHANGELOG.md              |   9 ++++++++
+ LICENSE                   |  16 +++++++++++++
+ PROVENANCE.md             |  49 +++++++++++++++++++++++++++++++++++++++
+ README.md                 |  57 ++++++++++++++++++++++++++++++++++++++++++++++
+ evidence/render.png       | Bin 0 -> 150526 bytes
+ evidence/render_7d_wb.png | Bin 0 -> 120657 bytes
+ evidence/smoke.json       |  28 +++++++++++++++++++++++
+ run.sh                    |  12 ++++++++++
+ 8 files changed, 171 insertions(+)
+
+commit 36b6e12f6cb7df60ab82a8248fdc750b86470e63
+Author: Liang Wenyan <agent@local>
+Date:   2026-12-26 00:31:57 +0800
+
+    feat(参考成品): 零依赖舆情看板（纯函数指标核 + 手写 SVG + 状态流）+ 13 条用例 + headless 冒烟
+
+ solution/README.md              |  45 +++++++++++++++++
+ solution/index.html             |  63 ++++++++++++++++++++++++
+ solution/src/app.mjs            |  90 ++++++++++++++++++++++++++++++++++
+ solution/src/charts.mjs         |  47 ++++++++++++++++++
+ solution/src/metrics.mjs        | 104 ++++++++++++++++++++++++++++++++++++++++
+ solution/tests/metrics.test.mjs |  88 ++++++++++++++++++++++++++++++++++
+ solution/tools/smoke.py         |  90 ++++++++++++++++++++++++++++++++++
+ 7 files changed, 527 insertions(+)
+
+commit bdedba613c3f40e544812827abcfaa5cf57c369a
+Author: Liang Wenyan <agent@local>
+Date:   2026-12-26 00:31:57 +0800
+
+    feat: 题目四部分之一二四（TASK 三轮演进 + 输入素材 + 16 条 rubric）+ 数据集生成器
+
+ TASK.md                                            |   41 +
+ ...70\203\345\261\200\347\272\277\346\241\206.svg" |   22 +
+ ...225\260\346\215\256\345\255\227\345\205\270.md" |   29 +
+ ...5\347\233\221\346\265\213_3000\346\235\241.csv" | 3001 ++++++++++++++++++++
+ ...233\221\346\265\213\347\234\213\346\235\277.md" |   35 +
+ rubric.md                                          |   39 +
+ tools/gen_dataset.py                               |   95 +
+ tools/make_provenance.py                           |   57 +
+ tools/stats.mjs                                    |   12 +
+ 9 files changed, 3331 insertions(+)
